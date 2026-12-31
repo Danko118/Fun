@@ -1,0 +1,19 @@
+strong {
+  display: block;
+  font-size: 44px;
+  margin: 16px;
+}
+.tap {
+  margin: auto;
+  min-width: 175px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  box-shadow:
+    0 6px var(--soft),
+    0 12px 35px color-mix(in srgb, var(--glow) 30%, transparent);
+  font-size: 22px;
+  user-select: none;
+}
+.tap:active:enabled {
+  transform: translateY(5px);
+}

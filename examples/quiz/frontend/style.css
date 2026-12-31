@@ -1,0 +1,5 @@
+.waiting {
+  color: var(--green);
+  font-weight: 600;
+  margin-top: 18px;
+}

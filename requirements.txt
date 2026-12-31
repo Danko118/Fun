@@ -1,0 +1,7 @@
+fastapi>=0.115,<1
+uvicorn>=0.35,<1
+websockets>=14,<18
+pydantic>=2.8,<3
+zeroconf>=0.154.1,<1
+ifaddr>=0.2,<1
+segno>=1.6,<2

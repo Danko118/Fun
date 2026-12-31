@@ -1,0 +1,177 @@
+.saveBox {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.saveBox h3 {
+  margin: 18px 0 8px;
+}
+.saveBox p {
+  font-size: 16px;
+}
+.saveBox .full,
+.saveBox textarea {
+  margin-top: 13px;
+}
+.saveBox textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 75px;
+  border-radius: var(--button);
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--muted);
+  padding: 12px;
+  font: 14px/1.35 monospace;
+}
+.saveLine,
+.savedRow,
+.seat,
+.sessionHeading,
+.shareActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.saveLine {
+  background: var(--bg);
+  border-radius: var(--button);
+  padding: 15px;
+}
+.saveLine svg,
+.seat span,
+.seat svg {
+  color: var(--accent);
+}
+.success {
+  color: var(--green);
+}
+.warn {
+  color: var(--gold);
+}
+.savedRow {
+  border-bottom: 1px solid var(--line);
+  padding: 10px 0;
+}
+.savedRow > button:first-child {
+  text-align: left;
+  flex: 1;
+  justify-content: flex-start;
+  min-width: 0;
+}
+.savedRow small {
+  display: block;
+  max-width: 245px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.seat {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 10px auto;
+  text-align: left;
+  background: var(--bg);
+  border: 1px solid var(--line);
+}
+.seat[aria-pressed="true"] {
+  border-color: var(--glow);
+  background: var(--soft);
+}
+.seat b {
+  min-width: 0;
+}
+.seat span {
+  margin-left: auto;
+  font-weight: 600;
+}
+.pin {
+  text-align: center;
+  font-size: 32px;
+  letter-spacing: 0.18em;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+output.pin {
+  display: block;
+  font-size: 40px;
+  padding: 18px 8px;
+  color: var(--accent);
+  border-radius: var(--button);
+  background: var(--soft);
+  margin-top: 16px;
+}
+.pending {
+  text-align: center;
+}
+.pending h3 {
+  justify-content: center;
+}
+.sessionHeading {
+  justify-content: space-between;
+}
+.sessionHeading .link {
+  z-index: 1;
+}
+.shareActions {
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+.shareActions button {
+  flex: 1;
+  white-space: nowrap;
+  gap: 6px;
+  padding: 10px;
+  font-size: 16px;
+}
+.shareActions svg {
+  width: 18px;
+}
+.player .seatAction {
+  padding: 5px 8px;
+  min-height: 36px;
+  font-size: 15px;
+  line-height: 1.1;
+  max-width: 102px;
+}
+.seatNote {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+.player.reserved {
+  flex-wrap: wrap;
+}
+.player.reserved b {
+  max-width: 52%;
+}
+.player.reserved .seatAction {
+  margin-left: auto;
+}
+.players .seatNote + .full {
+  margin-top: 10px;
+}
+@media (max-width: 820px) {
+  .manage .sessionHeading {
+    justify-content: center;
+  }
+  .manage .sessionHeading:has(h2:only-child) {
+    display: none;
+  }
+  .manage:has(.sessionHeading .link) {
+    gap: 8px;
+  }
+  .manage .sessionHeading .link {
+    width: 100%;
+  }
+  .sessionHeading .link svg {
+    width: 18px;
+  }
+}
+@media (max-width: 420px) {
+  .shareActions button {
+    width: 100%;
+    flex-basis: 100%;
+  }
+  .saveBox .savedRow small {
+    max-width: 180px;
+  }
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="252" viewBox="0 0 180 252">
+<title>Q of spades</title>
+<rect x="1" y="1" width="178" height="250" rx="14" fill="#fffdf8" stroke="#ded9ed" stroke-width="2"/>
+<defs><path id="s" fill="#24213e" d="M0-16C-4-10-14-5-14 2Q-13 13-2 6Q-2 10-6 14H6Q2 10 2 6Q13 13 14 2C14-5 4-10 0-16Z"/>
+<g id="index"><text x="19" y="32" fill="#24213e" font-family="Arial,sans-serif" font-weight="bold" font-size="29" text-anchor="middle">Q</text><use href="#s" transform="translate(19 49) rotate(0) scale(0.66)"/></g></defs>
+<use href="#index"/><use href="#index" transform="rotate(180 90 126)"/>
+<rect x="39" y="19" width="102" height="214" rx="9" stroke="#e1ba73" fill="#f4edf1"/>
+<g id="royal">
+<path fill="#24213e" d="M57 100V58Q82 40 112 56L100 100Z"/>
+<path fill="#ffce97" d="M79 58H109V70L116 78H109V89H94V103H76Z"/>
+<path fill="#24213e" d="M94 69Q103 62 106 69Z"/><circle cx="101" cy="72" r="2" fill="#24213e"/>
+<circle cx="78" cy="79" r="5" fill="#f7be45"/><path d="M99 83H109" stroke="#d22e51" stroke-width="3"/>
+<path fill="#f3b946" d="M59 60 51 31 73 43 90 23 106 43 122 31 114 60Z"/><path fill="#5944a5" d="m89 36 6 8-6 7-6-7Z"/>
+<path fill="#5944a5" d="M40 126V111L72 91 102 105 121 94 140 112V126Z"/>
+<path fill="#f9bd52" d="M54 102 64 96 101 126H83Z"/>
+<use href="#s" transform="translate(119 114) rotate(0) scale(0.62)"/>
+</g><use href="#royal" transform="rotate(180 90 126)"/>
+</svg>

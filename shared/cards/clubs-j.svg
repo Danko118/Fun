@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="252" viewBox="0 0 180 252">
+<title>J of clubs</title>
+<rect x="1" y="1" width="178" height="250" rx="14" fill="#fffdf8" stroke="#ded9ed" stroke-width="2"/>
+<defs><path id="s" fill="#24213e" d="M-5 14Q-1 10-2 4A8 8 0 1 1-7-5A8 8 0 1 1 7-5A8 8 0 1 1 2 4Q1 10 5 14Z"/>
+<g id="index"><text x="19" y="32" fill="#24213e" font-family="Arial,sans-serif" font-weight="bold" font-size="29" text-anchor="middle">J</text><use href="#s" transform="translate(19 49) rotate(0) scale(0.66)"/></g></defs>
+<use href="#index"/><use href="#index" transform="rotate(180 90 126)"/>
+<rect x="39" y="19" width="102" height="214" rx="9" stroke="#e1ba73" fill="#f4edf1"/>
+<g id="royal">
+<path fill="#24213e" d="M57 100V58Q82 40 112 56L100 100Z"/>
+<path fill="#ffce97" d="M79 58H109V70L116 78H109V89H94V103H76Z"/>
+<path fill="#24213e" d="M94 69Q103 62 106 69Z"/><circle cx="101" cy="72" r="2" fill="#24213e"/>
+<path stroke="#24213e" stroke-width="5" d="M94 83L106 79"/>
+<path fill="#5944a5" d="M56 59Q60 18 108 43L131 31 115 59Z"/><circle cx="130" cy="31" r="5" fill="#efb84c"/>
+<path fill="#5944a5" d="M40 126V111L72 91 102 105 121 94 140 112V126Z"/>
+<path fill="#f9bd52" d="M54 102 64 96 101 126H83Z"/>
+<use href="#s" transform="translate(119 114) rotate(0) scale(0.62)"/>
+</g><use href="#royal" transform="rotate(180 90 126)"/>
+</svg>

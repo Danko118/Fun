@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="252" viewBox="0 0 180 252">
+<title>8 of diamonds</title>
+<rect x="1" y="1" width="178" height="250" rx="14" fill="#fffdf8" stroke="#ded9ed" stroke-width="2"/>
+<defs><path id="s" fill="#d22e51" d="M0-16 12 0 0 16-12 0Z"/>
+<g id="index"><text x="19" y="32" fill="#d22e51" font-family="Arial,sans-serif" font-weight="bold" font-size="29" text-anchor="middle">8</text><use href="#s" transform="translate(19 49) rotate(0) scale(0.66)"/></g></defs>
+<use href="#index"/><use href="#index" transform="rotate(180 90 126)"/>
+<use href="#s" transform="translate(57 43) rotate(0) scale(1)"/><use href="#s" transform="translate(123 43) rotate(0) scale(1)"/><use href="#s" transform="translate(57 126) rotate(0) scale(1)"/><use href="#s" transform="translate(123 126) rotate(0) scale(1)"/><use href="#s" transform="translate(57 209) rotate(180) scale(1)"/><use href="#s" transform="translate(123 209) rotate(180) scale(1)"/><use href="#s" transform="translate(90 84) rotate(0) scale(1)"/><use href="#s" transform="translate(90 168) rotate(180) scale(1)"/>
+</svg>

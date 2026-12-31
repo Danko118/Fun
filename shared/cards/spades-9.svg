@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="252" viewBox="0 0 180 252">
+<title>9 of spades</title>
+<rect x="1" y="1" width="178" height="250" rx="14" fill="#fffdf8" stroke="#ded9ed" stroke-width="2"/>
+<defs><path id="s" fill="#24213e" d="M0-16C-4-10-14-5-14 2Q-13 13-2 6Q-2 10-6 14H6Q2 10 2 6Q13 13 14 2C14-5 4-10 0-16Z"/>
+<g id="index"><text x="19" y="32" fill="#24213e" font-family="Arial,sans-serif" font-weight="bold" font-size="29" text-anchor="middle">9</text><use href="#s" transform="translate(19 49) rotate(0) scale(0.66)"/></g></defs>
+<use href="#index"/><use href="#index" transform="rotate(180 90 126)"/>
+<use href="#s" transform="translate(57 43) rotate(0) scale(1)"/><use href="#s" transform="translate(123 43) rotate(0) scale(1)"/><use href="#s" transform="translate(57 98) rotate(0) scale(1)"/><use href="#s" transform="translate(123 98) rotate(0) scale(1)"/><use href="#s" transform="translate(57 154) rotate(180) scale(1)"/><use href="#s" transform="translate(123 154) rotate(180) scale(1)"/><use href="#s" transform="translate(57 209) rotate(180) scale(1)"/><use href="#s" transform="translate(123 209) rotate(180) scale(1)"/><use href="#s" transform="translate(90 126) rotate(0) scale(1)"/>
+</svg>

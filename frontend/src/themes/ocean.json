@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "id": "ocean",
+  "name": "Ocean",
+  "author": "Danko118",
+  "tokens": {
+    "bg": "#041621",
+    "surface": "#0e2b39",
+    "panel": "linear-gradient(125deg,#113341ee,#0a212eee)",
+    "shell": "linear-gradient(137deg,#061721f7,#0b2533fa)",
+    "line": "#255369",
+    "soft": "#114454",
+    "muted": "#adcad6",
+    "accent": "#63e7db",
+    "glow": "#148e99",
+    "action": "linear-gradient(115deg,#036778,#08766f)",
+    "sky": "radial-gradient(ellipse at 75% 0%,#15545e,#061622 70%)",
+    "round": "21px",
+    "button": "14px"
+  }
+}

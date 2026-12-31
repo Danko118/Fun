@@ -1,0 +1,11 @@
+{
+  "id": "hands",
+  "name": "Старшая карта",
+  "kind": "game",
+  "api_version": 1,
+  "frontend_api_version": 1,
+  "version": "1.0.0",
+  "min_players": 2,
+  "max_players": 6,
+  "phase_guard": true
+}

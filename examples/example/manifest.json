@@ -1,0 +1,12 @@
+{
+  "id": "example",
+  "name": "Жми на кнопку",
+  "version": "0.2.2",
+  "description": "Соревнуйтесь в скорости нажатий",
+  "min_players": 1,
+  "max_players": 20,
+  "frontend_api_version": 1,
+  "category": "reaction",
+  "author": "Danko118",
+  "duration_minutes": 1
+}

@@ -1,0 +1,170 @@
+:host {
+  display: block;
+  color: var(--text);
+  font-family: var(--font);
+  overflow-wrap: anywhere;
+}
+* {
+  box-sizing: border-box;
+}
+h2 {
+  font-size: 32px;
+  margin: 32px auto;
+}
+h3 {
+  font-size: 20px;
+  margin: 0;
+}
+header,
+.scores {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+p {
+  color: var(--muted);
+}
+button {
+  cursor: pointer;
+  background: var(--action);
+  font: 600 18px var(--font);
+  color: var(--text);
+  border-radius: var(--button);
+  border: 1px solid var(--glow);
+  padding: 12px 20px;
+  min-height: 48px;
+  touch-action: manipulation;
+}
+button:hover:enabled {
+  filter: brightness(1.16);
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+.card {
+  background: var(--surface);
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: var(--round);
+}
+.timer,
+.scores span {
+  padding: 10px 15px;
+  border-radius: var(--button);
+  background: var(--bg);
+}
+.timer {
+  font-variant-numeric: tabular-nums;
+}
+.choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+.choices button {
+  min-height: 75px;
+  font-size: 22px;
+  background: var(--soft);
+  color: var(--accent);
+}
+.choices button[aria-pressed="true"] {
+  background: var(--action);
+  opacity: 1;
+  color: var(--text);
+}
+.choices button[aria-pressed="true"]::after {
+  content: " ✓";
+}
+.scores {
+  margin-top: 38px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.scores b {
+  color: var(--accent);
+}
+@media (max-width: 820px) {
+  h2 {
+    font-size: 25px;
+    margin: 20px auto;
+  }
+  .choices {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .choices button {
+    min-height: 54px;
+    font-size: 19px;
+  }
+}
+
+:host([data-display]) .choices button {
+  opacity: 1;
+  color: var(--text);
+  font-size: clamp(22px, 1.9vw, 42px);
+  min-height: clamp(56px, 8vh, 108px);
+}
+:host([data-display]) h2 {
+  font-size: clamp(28px, 2.7vw, 60px);
+  margin: 2vh 0;
+}
+:host([data-display]) h3 {
+  font-size: clamp(20px, 1.7vw, 40px);
+}
+:host([data-display]) .scores {
+  margin-top: 2vh;
+  font-size: clamp(17px, 1.45vw, 32px);
+}
+:host([data-display]) .scores span {
+  padding: 6px 10px;
+}
+
+:host([data-spectator]) .choices button {
+  opacity: 1;
+  color: var(--text);
+}
+.hand,
+.dice,
+.teams {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 12px 0;
+}
+.hand img {
+  width: clamp(60px, 10vw, 112px);
+  display: block;
+}
+.hand button {
+  background: none;
+  padding: 0;
+  border: none;
+}
+.dice img {
+  width: clamp(68px, 11vw, 148px);
+}
+.teams .card {
+  flex: 1;
+  min-width: 140px;
+  text-align: left;
+}
+.teams ul {
+  padding-left: 20px;
+}
+.secret p:empty {
+  display: none;
+}
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+  border-radius: var(--round);
+}

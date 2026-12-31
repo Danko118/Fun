@@ -1,0 +1,15 @@
+{
+  "id": "quiz",
+  "name": "Блиц",
+  "version": "1.1.1",
+  "api_version": 1,
+  "min_players": 1,
+  "max_players": 20,
+  "environment_format": 1,
+  "default_environment": "world",
+  "frontend_api_version": 1,
+  "description": "Отвечайте на вопросы и набирайте очки",
+  "category": "trivia",
+  "author": "Danko118",
+  "duration_minutes": 5
+}

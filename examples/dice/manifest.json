@@ -1,0 +1,11 @@
+{
+  "id": "dice",
+  "name": "Dice",
+  "version": "1.0.0",
+  "kind": "tool",
+  "api_version": 1,
+  "frontend_api_version": 1,
+  "description": "Roll two dice on the shared screen",
+  "min_players": 1,
+  "max_players": 256
+}

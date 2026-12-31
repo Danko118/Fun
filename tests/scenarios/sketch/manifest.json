@@ -1,0 +1,10 @@
+{
+  "id": "sketch",
+  "name": "Общий рисунок",
+  "kind": "tool",
+  "api_version": 1,
+  "frontend_api_version": 1,
+  "version": "1.0.0",
+  "min_players": 1,
+  "max_players": 6
+}
