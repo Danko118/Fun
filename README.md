@@ -12,6 +12,24 @@
 
 Host a game night on one computer or phone. Friends join over the same Wi-Fi network using a QR code or a link. The Python server serves the prebuilt React client, runs the games and tracks scores in memory. Players only need a browser.
 
+## Fun-Games
+
+[Fun-Games](https://github.com/Danko118/Fun-Games) is the official library of 15 games and 3 tools. For your first game night, download **Fun-Standard.zip** from [Fun releases](https://github.com/Danko118/Fun/releases), extract it into a fresh folder and follow the quick start below.
+
+| Archive | Contents |
+| --- | --- |
+| Fun-Core.zip | Server and client with an empty catalog |
+| Fun-Standard.zip | All games and tools without the 18+ packs |
+| Fun-Full.zip | Everything in Standard plus 8 optional 18+ packs |
+
+**Code → Download ZIP** gives you the source without the library. To get the full collection with Git, run
+
+```sh
+git clone --recurse-submodules https://github.com/Danko118/Fun.git
+```
+
+In an existing clone, run `git submodule update --init --recursive` from the Fun root after pulling updates. The server loads the pinned library from `games/Fun-Games/games/`. A local folder at `games/<id>/` takes priority for that ID. Restart the server after changes.
+
 ## Quick start
 
 Install Python 3.11+ with pip and venv, extract the full project into a writable directory and run the launcher from the root.
@@ -23,7 +41,7 @@ Install Python 3.11+ with pip and venv, extract the full project into a writable
 
 The first run downloads Python dependencies into .venv. Later runs reuse the environment offline until requirements.txt changes. On Termux use your home directory and install Python first. Building third-party dependencies may require a compiler and Rust. If you move the project or change Python versions, recreate the virtual environment.
 
-Run `start.bat validate` or `sh start.sh validate` to check installed content. Pass `--host 127.0.0.1` for local use only. Stop with Ctrl+C. Export results before stopping. The default library is empty.
+Run `start.bat validate` or `sh start.sh validate` to check installed content. Pass `--host 127.0.0.1` for local use only. Stop with Ctrl+C. Export results before stopping.
 
 ### Manual installation
 
@@ -45,13 +63,13 @@ python -m venv .venv
 
 Open the address printed in the terminal. The server tries port 80, then 8080, 8081 and up if the port is busy or restricted. Use the actual port with `http://fun.local`. If local name resolution fails, use the IP address shown in the lobby. To specify a fixed port, pass `--port 9000`. Use `--host 127.0.0.1` for single-device testing.
 
-Choose a name and avatar, create a session and select **Invite friends**. The library starts empty. Install a game in `games/` and restart the server before creating a party. [Developer examples](examples/) are kept separately.
+Choose a name and avatar, create a session and select **Invite friends**. [Developer examples](examples/) are kept separately.
 
 ## Participants and tools in 0.9.2
 
 Before starting a game or tool, the host can select connected players, including or excluding themselves. Everyone else watches the public screen. Observers keep their room seats and scores. The host can still stop the module.
 
-Tools run one at a time in the same slot as games. Closing a tool leaves scores, game count and the last result unchanged. To try the optional [dice example](examples/dice/), copy that folder into games/dice and restart the server before creating a room. The catalog stays empty until you install a module.
+Tools run one at a time in the same slot as games. Closing a tool leaves scores, game count and the last result unchanged. To try the optional [dice example](examples/dice/), copy that folder into games/dice and restart the server before creating a room.
 
 [Module contract](docs/GAME_API.md) · [UI helpers](docs/FRONTEND_GAME_API.md)
 
@@ -121,3 +139,8 @@ Run `python -B tests/check_scenarios.py` from the project root after installing 
 [Changes](CHANGELOG.md) · [Compatibility](docs/COMPATIBILITY.md) · [Security](SECURITY.md)
 
 Original Fun code is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). See the [official terms](https://polyformproject.org/licenses/noncommercial/1.0.0). Third-party materials retain their own terms, including the [client notices](frontend/THIRD_PARTY.txt).
+
+
+## Building releases
+
+In a clone with the submodule initialized and Python dependencies installed, run `python scripts/build_release.py`. It packages the committed HEAD and pinned Fun-Games revision, validates the archives and saves them in `release/`. Run **Fun packages** manually in GitHub Actions to build artifacts. Pushing a `v*` tag also publishes the archives to GitHub Releases.
