@@ -58,8 +58,7 @@ def validate(root=ROOT):
     errors = []
     games = GameRegistry(root / "games")
     games.load_all()
-    folders = [p for p in games.games_dir.iterdir()
-               if p.is_dir() and not p.name.startswith((".", "__"))]
+    folders = games.module_folders()
     for folder in folders:
         plugin = games.plugins.get(folder.name)
         if plugin is None:

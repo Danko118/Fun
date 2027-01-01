@@ -111,12 +111,24 @@ class GameRegistry:
         self.games_dir = games_dir
         self.plugins: dict[str, GamePlugin] = {}
 
+    def module_folders(self) -> list[Path]:
+        # Resolve local overrides before importing any module.
+        library = self.games_dir / "Fun-Games"
+        folders = {}
+        for base in (library / "games", self.games_dir):
+            if not base.is_dir():
+                continue
+            for folder in base.iterdir():
+                if folder == library or folder.name.startswith((".", "__")):
+                    continue
+                if folder.is_dir():
+                    folders[folder.name] = folder
+        return sorted(folders.values(), key=lambda path: path.name)
+
     def load_all(self):
         self.games_dir.mkdir(parents=True, exist_ok=True)
         self.plugins.clear()
-        for folder in self.games_dir.iterdir():
-            if not folder.is_dir():
-                continue
+        for folder in self.module_folders():
             manifest_path = folder / "manifest.json"
             module_path = folder / "game.py"
             if not manifest_path.exists() or not module_path.exists():

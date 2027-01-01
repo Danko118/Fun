@@ -1,0 +1,3 @@
+[submodule "games/Fun-Games"]
+	path = games/Fun-Games
+	url = https://github.com/Danko118/Fun-Games.git
